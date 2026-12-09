@@ -12,7 +12,7 @@ yarn install sanity-plugin-vimeo-field
 npm install sanity-plugin-vimeo-field
 ```
 
-ℹ This is a **Sanity Studio** v3 plugin
+ℹ This is a **Sanity Studio** v6 (6.27+) and v7 plugin
 
 ## Configuration
 
